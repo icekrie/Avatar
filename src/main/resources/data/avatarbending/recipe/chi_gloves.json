@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:leather", "minecraft:leather", "minecraft:iron_nugget"],
+  "result": { "id": "avatarbending:chi_gloves", "count": 1 } }

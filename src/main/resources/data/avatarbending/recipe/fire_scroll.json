@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:paper", "minecraft:blaze_powder", "minecraft:diamond"],
+  "result": { "id": "avatarbending:fire_scroll", "count": 1 } }

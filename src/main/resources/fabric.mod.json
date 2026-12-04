@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "avatarbending",
+  "version": "${version}",
+  "name": "Avatar Bending",
+  "description": "Airbending, waterbending, earthbending and firebending from Avatar: The Last Airbender / Legend of Korra.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.avatarbending.AvatarBending"],
+    "client": ["com.avatarbending.client.AvatarBendingClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:paper", "minecraft:prismarine_shard", "minecraft:diamond"],
+  "result": { "id": "avatarbending:water_scroll", "count": 1 } }
